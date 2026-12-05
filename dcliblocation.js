@@ -307,7 +307,7 @@
         } else if (서가위치 === '2층-03') {
             imageUrl = 'https://bslibdev.github.io/dcliblocation/img/종합자료실(2층)-03.png';
         } else if (서가위치 === '2층-04') {
-            imageUrl = 'https://bslibdev.github.io/dcliblocation/img/종합자료실(2층)-04.pngg';
+            imageUrl = 'https://bslibdev.github.io/dcliblocation/img/종합자료실(2층)-04.png';
         } else if (서가위치 === '2층-05') {
             imageUrl = 'https://bslibdev.github.io/dcliblocation/img/종합자료실(2층)-05.png';
         } else if (서가위치 === '2층-06') {
